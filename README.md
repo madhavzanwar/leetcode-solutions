@@ -852,6 +852,7 @@ My LeetCode problem-solving journey — tracking solutions and progress in DSA.
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/madhavzanwar/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/madhavzanwar/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
