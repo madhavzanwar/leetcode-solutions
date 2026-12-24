@@ -25,6 +25,7 @@ My LeetCode problem-solving journey — tracking solutions and progress in DSA.
 | [0258-add-digits](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0486-predict-the-winner](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0509-fibonacci-number) |
@@ -783,6 +784,7 @@ My LeetCode problem-solving journey — tracking solutions and progress in DSA.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/madhavzanwar/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/madhavzanwar/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 ## Geometry
 |  |
