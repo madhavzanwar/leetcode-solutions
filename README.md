@@ -102,6 +102,7 @@ My LeetCode problem-solving journey — tracking solutions and progress in DSA.
 | [3870-count-commas-in-range](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
@@ -173,6 +174,7 @@ My LeetCode problem-solving journey — tracking solutions and progress in DSA.
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -209,6 +211,7 @@ My LeetCode problem-solving journey — tracking solutions and progress in DSA.
 | [3498-reverse-degree-of-a-string](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3701-compute-alternating-sum) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/madhavzanwar/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/madhavzanwar/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 ## Array
 |  |
